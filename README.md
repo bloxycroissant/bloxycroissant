@@ -43,15 +43,33 @@
 
 ---
 
+## 💡 Personal Projects
+
+### 🛡️ PacketGuard *(Personal Project)*
+> **Role:** 👤 Creator, UI/UX Designer & Lead Developer
+>
+> An independent cybersecurity tower-defense game built in LibGDX that turns core DSA concepts into interactive gameplay. Features weighted-graph pathfinding, an adaptive **Lesson Notebook** with multi-lens tabs (`10+`, `CS`, `EDU`, `ST`), persistent SQLite progress tracking, and dynamic **"Virus Breach"** visual effects tied to Server Core health.
+>
+> 🛠️ **Tech Stack:** `Java` • `LibGDX` • `Gradle` • `SQLite` • `ShapeRenderer` • `Figma`
+
+### 🌐 Biosphere Quest Website *(Personal Project)*
+> **Role:** 👤 Solo Designer & Developer
+>
+> The official web showcase and companion hub for **Biosphere Quest**, highlighting its mascots **Astro & Stella**, MATATAG-aligned learning worlds, arcade mini-games, and UI/UX design system through a responsive, cosmic-themed interface.
+>
+> 🛠️ **Tech Stack:** `React` • `TypeScript` • `Vite` • `Tailwind CSS` • `Figma`
+
+---
+
 ## 🧰 Technical Proficiency & Tools
 
 <div align="center">
 
 | **Frontend & Mobile** | **Backend & Databases** | **Low-Level & Tools** | **Design & Workflow** |
 | :---: | :---: | :---: | :---: |
-| React Native / Expo | **Java (OOP / Backend)** | 16-bit x86 NASM | Figma UI/UX |
-| TypeScript & JavaScript | Node.js & Supabase | Git & GitHub | Tailwind CSS |
-| HTML5 & CSS3 | PostgreSQL & MySQL | VS Code & Gradle | Glassmorphism |
+| React Native / Expo | **Java (OOP / Backend)** | LibGDX & Game VFX | Figma UI/UX |
+| React & Vite | Node.js & Supabase | 16-bit x86 NASM | Tailwind CSS |
+| TypeScript & JavaScript | PostgreSQL, MySQL & SQLite | Git, GitHub & Gradle | Glassmorphism |
 
 </div>
 
@@ -63,7 +81,7 @@
 
   <!-- Custom Cosmic Stat Badges -->
   <img src="https://img.shields.io/badge/⭐_Total_XP-5,400%2B-0a0b18?style=for-the-badge&logoColor=facc15&labelColor=0a0b18&color=38bdf8" alt="Total XP" />
-  <img src="https://img.shields.io/badge/🚀_Repositories-4%2B-0a0b18?style=for-the-badge&logoColor=38bdf8&labelColor=0a0b18&color=facc15" alt="Repositories" />
+  <img src="https://img.shields.io/badge/🚀_Repositories-5%2B-0a0b18?style=for-the-badge&logoColor=38bdf8&labelColor=0a0b18&color=facc15" alt="Repositories" />
   <img src="https://img.shields.io/badge/🎯_Level-Space_Scholar-0a0b18?style=for-the-badge&logoColor=86efac&labelColor=0a0b18&color=38bdf8" alt="Level" />
 
   <br/><br/>
@@ -72,6 +90,7 @@
   <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-%2338BDF8.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly" />
@@ -85,6 +104,7 @@
 <div align="center">
 
 📧 **Project Contact:** `denisebiospherequest@gmail.com`  
+📧 **Project Contact (Discord):** `bloxycroissant`  
 
 <br>
 
