@@ -61,11 +61,35 @@
 ## 🧰 Technical Proficiency & Skills
 
 * 💻 **Programming Languages**
-  * `C++` • `C#` • `Python` • `Luau` • `Java` • `JavaScript` • `TypeScript` • `SQL` • `x86/NASM Assembly`
+  * ![C++](https://img.shields.io/badge/C%2B%2B-091426?style=flat-square&logo=cplusplus&logoColor=38BDF8)
+    ![C#](https://img.shields.io/badge/C%23-091426?style=flat-square&logo=csharp&logoColor=06B6D4)
+    ![Python](https://img.shields.io/badge/Python-091426?style=flat-square&logo=python&logoColor=38BDF8)
+    ![Luau](https://img.shields.io/badge/Luau-091426?style=flat-square&logo=roblox&logoColor=22D3EE)
+    ![Java](https://img.shields.io/badge/Java-091426?style=flat-square&logo=openjdk&logoColor=38BDF8)
+    ![JavaScript](https://img.shields.io/badge/JavaScript-091426?style=flat-square&logo=javascript&logoColor=67E8F9)
+    ![TypeScript](https://img.shields.io/badge/TypeScript-091426?style=flat-square&logo=typescript&logoColor=0284C7)
+    ![SQL](https://img.shields.io/badge/SQL-091426?style=flat-square&logo=postgresql&logoColor=06B6D4)
+    ![NASM](https://img.shields.io/badge/x86%2FNASM%20Assembly-091426?style=flat-square&logo=assemblyscript&logoColor=7DD3FC)
+
 * ⚛️ **Frameworks & Libraries**
-  * `ReactJS` • `React Native` • `Expo` • `Spring Boot` • `LibGDX` • `Tailwind CSS`
+  * ![ReactJS](https://img.shields.io/badge/ReactJS-031c33?style=flat-square&logo=react&logoColor=38BDF8)
+    ![React Native](https://img.shields.io/badge/React%20Native-031c33?style=flat-square&logo=react&logoColor=22D3EE)
+    ![Expo](https://img.shields.io/badge/Expo-031c33?style=flat-square&logo=expo&logoColor=E0F2FE)
+    ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-031c33?style=flat-square&logo=springboot&logoColor=34D399)
+    ![LibGDX](https://img.shields.io/badge/LibGDX-031c33?style=flat-square&logo=java&logoColor=06B6D4)
+    ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-031c33?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+
 * 🛸 **Developer Tools & Platforms**
-  * `Canva` • `Figma` • `GitHub` • `Visual Studio Code` • `Supabase` • `Lucidchart` • `Roblox Studio` • `Unity` • `Gradle`
+  * ![Canva](https://img.shields.io/badge/Canva-091426?style=flat-square&logo=canva&logoColor=22D3EE)
+    ![Figma](https://img.shields.io/badge/Figma-091426?style=flat-square&logo=figma&logoColor=38BDF8)
+    ![GitHub](https://img.shields.io/badge/GitHub-091426?style=flat-square&logo=github&logoColor=E0F2FE)
+    ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-091426?style=flat-square&logo=visualstudiocode&logoColor=0284C7)
+    ![Supabase](https://img.shields.io/badge/Supabase-091426?style=flat-square&logo=supabase&logoColor=2DD4BF)
+    ![Lucidchart](https://img.shields.io/badge/Lucidchart-091426?style=flat-square&logo=diagramsdotnet&logoColor=38BDF8)
+    ![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-091426?style=flat-square&logo=robloxstudio&logoColor=38BDF8)
+    ![Unity](https://img.shields.io/badge/Unity-091426?style=flat-square&logo=unity&logoColor=CBD5E1)
+    ![Gradle](https://img.shields.io/badge/Gradle-091426?style=flat-square&logo=gradle&logoColor=06B6D4)
+
 * 🐚 **Technical & Core Skills**
   * UI/UX Design • Full-Stack Web & Mobile Development • Wireframing & Prototyping • Game Architecture • Game Development • Glassmorphism
 
