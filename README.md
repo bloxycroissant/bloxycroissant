@@ -100,7 +100,6 @@
 <div align="center">
 
   <!-- Custom Cosmic & Ocean Stat Badges -->
-  <img src="https://img.shields.io/badge/⭐_Contributions-500+%2B-031c33?style=for-the-badge&logoColor=facc15&labelColor=091426&color=38bdf8" alt="Contributions" />
   <img src="https://img.shields.io/badge/🚀_Repositories-5%2B-031c33?style=for-the-badge&logoColor=38bdf8&labelColor=091426&color=0284c7" alt="Repositories" />
   <img src="https://img.shields.io/badge/🌊_Level-Space_Scholar-031c33?style=for-the-badge&logoColor=86efac&labelColor=091426&color=06b6d4" alt="Level" />
 
