@@ -104,7 +104,7 @@
 <div align="center">
 
 📧 **Project Contact:** `denisebiospherequest@gmail.com`  
-📧 **Project Contact (Discord):** `bloxycroissant`  
+`Discord: bloxycroissant`  
 
 <br>
 
