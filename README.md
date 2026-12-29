@@ -18,15 +18,11 @@
 
 ## 🌟 16 Years of Art Meets Modern Code
 
-* 🎨 **Design & Visual Arts**
-  * ✨ **16+ Years** of Traditional & Digital Art
-  * 💎 Glassmorphic UI & Figma Master
-* 💻 **Engineering & Development**
-  * ⚛️ **Full-Stack** Mobile & Web Architecture
-  * 🎮 Game Physics & UI Interactivity
-* 🏅 **Leadership & Grit**
-  * 🥋 Athlete *(2016–2026)*
-  * 🏐 Former Volleyball Varsity
+| 🎨 Design & Visual Arts | 💻 Engineering & Development | 🏅 Leadership & Grit |
+| :--- | :--- | :--- |
+| ✨ **16+ Years** Traditional & Digital Art | ⚛️ **Full-Stack** Mobile & Web Architecture | 🥋 **Athlete** *(2016–2026)* |
+| 💎 **Glassmorphic UI** & Figma Master | 🎮 **Game Physics** & UI Interactivity | 🏐 **Former Volleyball Varsity** |
+| 🫧 **Cosmic & Ocean** Aesthetic Direction | 🌊 **Scalable Systems** & Clean Code | 🧭 **Team Leadership** & Grit |
 
 ---
 
@@ -57,7 +53,7 @@
 ### 🌐 2. Biosphere Quest Website *(Personal Project)*
 * 👤 **Role:** Solo Designer & Developer
 * 🫧 **Overview:** The official web showcase and companion hub for **Biosphere Quest**.
-* ⭐ **Key Features:** Highlights mascots **Astro & Stella**, MATATAG-aligned learning worlds, arcade mini-games, and the UI/UX design system through a responsive, cosmic-themed interface.
+* ⭐ **Key Features:** Highlights mascots **Astro & Stella**, MATATAG-aligned learning worlds, arcade mini-games, and the UI/UX design system through a responsive, cosmic-ocean interface.
 * 🛠️ **Tech Stack:** `React` • `TypeScript` • `Vite` • `Tailwind CSS` • `Figma`
 
 ---
@@ -80,9 +76,9 @@
 <div align="center">
 
   <!-- Custom Cosmic & Ocean Stat Badges -->
-  <img src="https://img.shields.io/badge/⭐_Total_XP-5,400%2B-0a0b18?style=for-the-badge&logoColor=facc15&labelColor=0a0b18&color=38bdf8" alt="Total XP" />
-  <img src="https://img.shields.io/badge/🚀_Repositories-5%2B-0a0b18?style=for-the-badge&logoColor=38bdf8&labelColor=0a0b18&color=0284c7" alt="Repositories" />
-  <img src="https://img.shields.io/badge/🌊_Level-Space_Scholar-0a0b18?style=for-the-badge&logoColor=86efac&labelColor=0a0b18&color=06b6d4" alt="Level" />
+  <img src="https://img.shields.io/badge/⭐_Total_XP-5,400%2B-031c33?style=for-the-badge&logoColor=facc15&labelColor=091426&color=38bdf8" alt="Total XP" />
+  <img src="https://img.shields.io/badge/🚀_Repositories-5%2B-031c33?style=for-the-badge&logoColor=38bdf8&labelColor=091426&color=0284c7" alt="Repositories" />
+  <img src="https://img.shields.io/badge/🌊_Level-Space_Scholar-031c33?style=for-the-badge&logoColor=86efac&labelColor=091426&color=06b6d4" alt="Level" />
 
   <br/><br/>
 
