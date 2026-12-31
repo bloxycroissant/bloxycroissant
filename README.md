@@ -161,8 +161,8 @@
 
 * 📧 **Email:** `denisebiospherequest@gmail.com`
 * 💬 **Discord:** `bloxycroissant`
-* 🫰 **Facebook:** `Christianne Denise Sabando` *
-* 🩵 **Github:** `bloxycroissant`*
+* 🫰 **Facebook:** `Christianne Denise Sabando` 
+* 🩵 **Github:** `bloxycroissant`
 
 <div align="center">
 
