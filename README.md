@@ -31,8 +31,8 @@
 | 🌌 Organization | 🏷️ Tier | 🎯 Focus & Role |
 | :--- | :--- | :--- |
 | **CROISSANT GAMES (2022 - Present)** | Main Personal Org | Indie game development, creative experiments & UI/UX craft |
-| **FANATIC FOUR GAMES (2026 - 2027)** | Main School Org | Flagship collaborative & academic game/app builds |
-| **404: Brain Not Found (2026 - 2027)** | Sub School Org | Rapid prototypes, hack-style experiments & side projects |
+| **FANATIC FOUR GAMES (2026 - 2027)** | Main School Group Project | Flagship collaborative & academic game/app builds |
+| **404: Brain Not Found (2026 - 2027)** | Sub School Group Project | Rapid prototypes, hack-style experiments & side projects |
 
 <div align="center">
 
