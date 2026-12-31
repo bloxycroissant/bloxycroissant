@@ -6,7 +6,7 @@
 
 ### 🪐 *UI/UX Designer • UI/UX Developer • Game Developer • Full Stack Developer • CS Student* 🫧
 
-<img src="https://raw.githubusercontent.com/ABS-CBN/assets/main/spacer.gif" height="10">
+![Cosmic Ocean Divider](https://capsule-render.vercel.app/api?type=wave&color=0:091426,50:0284c7,100:22d3ee&height=95&section=header)
 
 ---
 
@@ -36,9 +36,9 @@
 
 <div align="center">
 
-![CROISSANT GAMES](https://img.shields.io/badge/CROISSANT%20GAMES-Personal%20Org%20%282026%29-091426?style=for-the-badge&color=0284c7&logoColor=38bdf8)
-![FANATIC FOUR GAMES](https://img.shields.io/badge/FANATIC%20FOUR%20GAMES-School%20Org%20%282026%29-091426?style=for-the-badge&color=06b6d4&logoColor=22d3ee)
-![404: Brain Not Found](https://img.shields.io/badge/404%3A%20Brain%20Not%20Found-Sub%20School%20Org%20%282026%29-091426?style=for-the-badge&color=0369a1&logoColor=7dd3fc)
+![CROISSANT GAMES](https://img.shields.io/badge/CROISSANT%20GAMES-Personal%20Org%20%282022--Present%29-091426?style=for-the-badge&color=0284c7&logoColor=38bdf8)
+![FANATIC FOUR GAMES](https://img.shields.io/badge/FANATIC%20FOUR%20GAMES-School%20Org%20%282026--2027%29-091426?style=for-the-badge&color=06b6d4&logoColor=22d3ee)
+![404: Brain Not Found](https://img.shields.io/badge/404%3A%20Brain%20Not%20Found-Sub%20School%20Org%20%282026--2027%29-091426?style=for-the-badge&color=0369a1&logoColor=7dd3fc)
 
 </div>
 
@@ -80,18 +80,31 @@
 * ⭐ **Key Features:** Highlights mascots **Astro & Stella**, MATATAG-aligned learning worlds, arcade mini-games, and the UI/UX design system through a responsive, cosmic-ocean interface.
 * 🛠️ **Tech Stack:** `React` • `TypeScript` • `Vite` • `Tailwind CSS` • `Figma`
 
+<details>
+<summary>🧭 <strong>Click to view Design Philosophy & Engineering Notes</strong></summary>
+
+> *“Good UI shouldn't just look deep—it should feel responsive, legible, and calm even when the underlying state is complex.”*
+
+* **Visual System:** Glassmorphic surfaces, high-contrast cyan/sky accents (`#38BDF8`, `#22D3EE`), and dark-navy depth layers.
+* **Cross-Discipline Loop:** Figma prototypes → component tokens → interactive physics/state → real user feedback.
+
+</details>
+
 ---
 
 ## 🧰 Technical Proficiency & Skills
 
 * 💻 **Programming Languages**
-  * ![C++](https://img.shields.io/badge/C%2B%2B-091426?style=flat-square&logo=cplusplus&logoColor=38BDF8)
+  * ![HTML5](https://img.shields.io/badge/HTML5-031c33?style=flat-square&logo=html5&logoColor=38BDF8)
+    ![CSS3](https://img.shields.io/badge/CSS3-031c33?style=flat-square&logo=css3&logoColor=22D3EE)
+    ![C++](https://img.shields.io/badge/C%2B%2B-091426?style=flat-square&logo=cplusplus&logoColor=38BDF8)
     ![C#](https://img.shields.io/badge/C%23-091426?style=flat-square&logo=csharp&logoColor=06B6D4)
     ![Python](https://img.shields.io/badge/Python-091426?style=flat-square&logo=python&logoColor=38BDF8)
     ![Luau](https://img.shields.io/badge/Luau-091426?style=flat-square&logo=roblox&logoColor=22D3EE)
     ![Java](https://img.shields.io/badge/Java-091426?style=flat-square&logo=openjdk&logoColor=38BDF8)
     ![JavaScript](https://img.shields.io/badge/JavaScript-091426?style=flat-square&logo=javascript&logoColor=67E8F9)
     ![TypeScript](https://img.shields.io/badge/TypeScript-091426?style=flat-square&logo=typescript&logoColor=0284C7)
+    ![Kotlin Soon](https://img.shields.io/badge/Kotlin%20(Soon)-031c33?style=flat-square&logo=kotlin&logoColor=A855F7)
     ![SQL](https://img.shields.io/badge/SQL-091426?style=flat-square&logo=postgresql&logoColor=06B6D4)
     ![NASM](https://img.shields.io/badge/x86%2FNASM%20Assembly-091426?style=flat-square&logo=assemblyscript&logoColor=7DD3FC)
 
@@ -100,7 +113,7 @@
     ![React Native](https://img.shields.io/badge/React%20Native-031c33?style=flat-square&logo=react&logoColor=22D3EE)
     ![Expo](https://img.shields.io/badge/Expo-031c33?style=flat-square&logo=expo&logoColor=E0F2FE)
     ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-031c33?style=flat-square&logo=springboot&logoColor=34D399)
-    <a href="https://libgdx.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/libgdx/libgdx/master/libgdx_logo_dark.svg" alt="libGDX" height="20" style="background:#031c33;padding:2px 6px;border-radius:3px;vertical-align:middle;" /></a>
+    <a href="https://libgdx.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/libgdx/libgdx/master/libgdx_logo_dark.svg" alt="libGDX" height="20" /></a>
     ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-031c33?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
 * 🛸 **Developer Tools & Platforms**
@@ -111,7 +124,7 @@
     ![Supabase](https://img.shields.io/badge/Supabase-091426?style=flat-square&logo=supabase&logoColor=2DD4BF)
     ![Lucidchart](https://img.shields.io/badge/Lucidchart-091426?style=flat-square&logo=diagramsdotnet&logoColor=38BDF8)
     ![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-091426?style=flat-square&logo=robloxstudio&logoColor=38BDF8)
-    ![Unity](https://img.shields.io/badge/Unity-091426?style=flat-square&logo=unity&logoColor=CBD5E1)
+    ![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=CBD5E1)
     ![Gradle](https://img.shields.io/badge/Gradle-091426?style=flat-square&logo=gradle&logoColor=06B6D4)
 
 * 🐚 **Technical & Core Skills**
@@ -151,7 +164,7 @@
 
 <div align="center">
 
-<br>
+![Cosmic Ocean Footer](https://capsule-render.vercel.app/api?type=wave&color=0:22d3ee,50:0284c7,100:091426&height=80&section=footer)
 
 ⭐ *“Building stellar digital worlds, drifting from deep seas to distant galaxies—one line of code at a time.”* 🌊
 
