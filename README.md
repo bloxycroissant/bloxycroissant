@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 🌌 Welcome to Bloxy's Cosmic Ocean! 🌊
@@ -26,6 +27,24 @@
 
 ---
 
+## 🏛️ Developed Organizations *(Est. 2026)*
+
+| 🌌 Organization | 🏷️ Tier | 🎯 Focus & Role |
+| :--- | :--- | :--- |
+| **CROISSANT GAMES** | Main Personal Org | Indie game development, creative experiments & UI/UX craft |
+| **FANATIC FOUR GAMES** | Main School Org | Flagship collaborative & academic game/app builds |
+| **404: Brain Not Found** | Sub School Org | Rapid prototypes, hack-style experiments & side projects |
+
+<div align="center">
+
+![CROISSANT GAMES](https://img.shields.io/badge/CROISSANT%20GAMES-Personal%20Org%20%282026%29-091426?style=for-the-badge&color=0284c7&logoColor=38bdf8)
+![FANATIC FOUR GAMES](https://img.shields.io/badge/FANATIC%20FOUR%20GAMES-School%20Org%20%282026%29-091426?style=for-the-badge&color=06b6d4&logoColor=22d3ee)
+![404: Brain Not Found](https://img.shields.io/badge/404%3A%20Brain%20Not%20Found-Sub%20School%20Org%20%282026%29-091426?style=for-the-badge&color=0369a1&logoColor=7dd3fc)
+
+</div>
+
+---
+
 ## 🚀 Featured Group Projects & Leadership
 
 ### 🌍 1. Biosphere Quest *(Mobile Computing Group Project)*
@@ -39,6 +58,12 @@
 * 🫧 **Overview:** A comprehensive wellness tracker and nutrition journal built to help users log meals, monitor macronutrients, and build healthy lifestyle habits.
 * ⭐ **Key Features:** Polished, intuitive interface focused on seamless daily tracking and clean OOP architecture.
 * 🛠️ **Tech Stack:** `Java` • `React` • `Vite` • `TypeScript` • `Tailwind CSS` • `PostgreSQL`
+
+### 🍔 3. Food Invaders *(Assembly Language Group Project)*
+* 🎨 **Role:** Sprite / Visual Designer
+* 🫧 **Overview:** A modified arcade take on **Space Invaders** built in Assembly Language, swapping classic alien waves for food-themed invaders.
+* ⭐ **Key Features:** Colored ASCII art sprites, menus, flowcharts, and visual documentation supporting retro arcade gameplay.
+* 🛠️ **Tech Stack:** `x86/NASM Assembly Language`
 
 ---
 
