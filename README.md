@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # 🌌 Welcome to Bloxy's Cosmic Ocean! 🌊
@@ -101,7 +100,7 @@
     ![React Native](https://img.shields.io/badge/React%20Native-031c33?style=flat-square&logo=react&logoColor=22D3EE)
     ![Expo](https://img.shields.io/badge/Expo-031c33?style=flat-square&logo=expo&logoColor=E0F2FE)
     ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-031c33?style=flat-square&logo=springboot&logoColor=34D399)
-    ![LibGDX](https://img.shields.io/badge/LibGDX-031c33?style=flat-square&logo=java&logoColor=06B6D4)
+    <a href="https://libgdx.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/libgdx/libgdx/master/libgdx_logo_dark.svg" alt="libGDX" height="20" style="background:#031c33;padding:2px 6px;border-radius:3px;vertical-align:middle;" /></a>
     ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-031c33?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
 * 🛸 **Developer Tools & Platforms**
