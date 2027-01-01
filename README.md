@@ -48,6 +48,7 @@
   <img src="https://capsule-render.vercel.app/api?type=wave&color=0:091426,50:0284c7,100:22d3ee&height=55&section=header" width="100%" />
 </p>
 
+---
 
 ## 🚀 Featured Group Projects & Leadership
 
@@ -90,7 +91,7 @@
 
 > *“Good UI shouldn't just look deep—it should feel responsive, legible, and calm even when the underlying state is complex.”*
 
-* **Visual System:** Glassmorphic surfaces, high-contrast cyan/sky accents (`#38BDF8`, `#22D3EE`), and dark-navy depth layers.
+* **Visual System:** Glassmorphic surfaces, high-contrast cyan/sky accents (`#38BDF8`, `#22D3EE`), and dark-navy depth layers (`#091426`, `#031c33`).
 * **Cross-Discipline Loop:** Figma prototypes → component tokens → interactive physics/state → real user feedback.
 
 </details>
