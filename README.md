@@ -168,8 +168,7 @@
 [![Email](https://img.shields.io/badge/Email-denisebiospherequest%40gmail.com-091426?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=031c33)](mailto:denisebiospherequest@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-bloxycroissant-091426?style=for-the-badge&logo=discord&logoColor=22D3EE&labelColor=031c33)](https://discord.com)
 [![GitHub](https://img.shields.io/badge/GitHub-bloxycroissant-091426?style=for-the-badge&logo=github&logoColor=E0F2FE&labelColor=031c33)](https://github.com/bloxycroissant)
-
-*🫰 Facebook: **Christianne Denise Sabando***
+[![Facebook](https://img.shields.io/badge/Facebook-Christianne%20Denise%20Sabando-091426?style=for-the-badge&logo=facebook&logoColor=38BDF8&labelColor=031c33)](https://www.facebook.com/)
 
 <br/>
 
