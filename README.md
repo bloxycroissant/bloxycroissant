@@ -99,68 +99,48 @@
 
 ---
 
-## 🧰 Technical Proficiency & Skills
-
-* 💻 **Programming Languages**
-  * ![HTML5](https://img.shields.io/badge/HTML5-031c33?style=flat-square&logo=html5&logoColor=38BDF8)
-    ![CSS3](https://img.shields.io/badge/CSS3-031c33?style=flat-square&logo=css3&logoColor=22D3EE)
-    ![C++](https://img.shields.io/badge/C%2B%2B-091426?style=flat-square&logo=cplusplus&logoColor=38BDF8)
-    ![C#](https://img.shields.io/badge/C%23-091426?style=flat-square&logo=csharp&logoColor=06B6D4)
-    ![Python](https://img.shields.io/badge/Python-091426?style=flat-square&logo=python&logoColor=38BDF8)
-    ![Luau](https://img.shields.io/badge/Luau-091426?style=flat-square&logo=roblox&logoColor=22D3EE)
-    ![Java](https://img.shields.io/badge/Java-091426?style=flat-square&logo=openjdk&logoColor=38BDF8)
-    ![JavaScript](https://img.shields.io/badge/JavaScript-091426?style=flat-square&logo=javascript&logoColor=67E8F9)
-    ![TypeScript](https://img.shields.io/badge/TypeScript-091426?style=flat-square&logo=typescript&logoColor=0284C7)
-    ![Kotlin Soon](https://img.shields.io/badge/Kotlin%20(Soon)-031c33?style=flat-square&logo=kotlin&logoColor=A855F7)
-    ![SQL](https://img.shields.io/badge/SQL-091426?style=flat-square&logo=postgresql&logoColor=06B6D4)
-    ![NASM](https://img.shields.io/badge/x86%2FNASM%20Assembly-091426?style=flat-square&logo=assemblyscript&logoColor=7DD3FC)
-
-* ⚛️ **Frameworks & Libraries**
-  * ![ReactJS](https://img.shields.io/badge/ReactJS-031c33?style=flat-square&logo=react&logoColor=38BDF8)
-    ![React Native](https://img.shields.io/badge/React%20Native-031c33?style=flat-square&logo=react&logoColor=22D3EE)
-    ![Expo](https://img.shields.io/badge/Expo-031c33?style=flat-square&logo=expo&logoColor=E0F2FE)
-    ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-031c33?style=flat-square&logo=springboot&logoColor=34D399)
-    <a href="https://libgdx.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/libgdx/libgdx/master/libgdx_logo_dark.svg" alt="libGDX" height="20" /></a>
-    ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-031c33?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-
-* 🛸 **Developer Tools & Platforms**
-  * ![Canva](https://img.shields.io/badge/Canva-091426?style=flat-square&logo=canva&logoColor=22D3EE)
-    ![Figma](https://img.shields.io/badge/Figma-091426?style=flat-square&logo=figma&logoColor=38BDF8)
-    ![GitHub](https://img.shields.io/badge/GitHub-091426?style=flat-square&logo=github&logoColor=E0F2FE)
-    ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-091426?style=flat-square&logo=visualstudiocode&logoColor=0284C7)
-    ![Supabase](https://img.shields.io/badge/Supabase-091426?style=flat-square&logo=supabase&logoColor=2DD4BF)
-    ![Lucidchart](https://img.shields.io/badge/Lucidchart-091426?style=flat-square&logo=diagramsdotnet&logoColor=38BDF8)
-    ![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-091426?style=flat-square&logo=robloxstudio&logoColor=38BDF8)
-    ![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=CBD5E1)
-    ![Gradle](https://img.shields.io/badge/Gradle-091426?style=flat-square&logo=gradle&logoColor=06B6D4)
-
-* 🐚 **Technical & Core Skills**
-  * UI/UX Design • Full-Stack Web & Mobile Development • Wireframing & Prototyping • Game Architecture • Game Development • Glassmorphism
-
 ---
 
-## 📊 GitHub Activity & Streaks
+## 🧰 Technical Proficiency & Skills
 
 <div align="center">
 
-  <!-- Custom Cosmic & Ocean Stat Badges -->
-  <img src="https://img.shields.io/badge/🚀_Repositories-5%2B-031c33?style=for-the-badge&logoColor=38bdf8&labelColor=091426&color=0284c7" alt="Repositories" />
-  <img src="https://img.shields.io/badge/🌊_Level-Space_Scholar-031c33?style=for-the-badge&logoColor=86efac&labelColor=091426&color=06b6d4" alt="Level" />
+#### 💻 Programming Languages
+![HTML5](https://img.shields.io/badge/HTML5-031c33?style=flat-square&logo=html5&logoColor=38BDF8)
+![CSS3](https://img.shields.io/badge/CSS3-031c33?style=flat-square&logo=css3&logoColor=22D3EE)
+![C++](https://img.shields.io/badge/C%2B%2B-091426?style=flat-square&logo=cplusplus&logoColor=38BDF8)
+![C#](https://img.shields.io/badge/C%23-091426?style=flat-square&logo=csharp&logoColor=06B6D4)
+![Python](https://img.shields.io/badge/Python-091426?style=flat-square&logo=python&logoColor=38BDF8)
+![Luau](https://img.shields.io/badge/Luau-091426?style=flat-square&logo=roblox&logoColor=22D3EE)
+![Java](https://img.shields.io/badge/Java-091426?style=flat-square&logo=openjdk&logoColor=38BDF8)
+![JavaScript](https://img.shields.io/badge/JavaScript-091426?style=flat-square&logo=javascript&logoColor=67E8F9)
+![TypeScript](https://img.shields.io/badge/TypeScript-091426?style=flat-square&logo=typescript&logoColor=0284C7)
+![Kotlin Soon](https://img.shields.io/badge/Kotlin%20(Soon)-031c33?style=flat-square&logo=kotlin&logoColor=A855F7)
+![SQL](https://img.shields.io/badge/SQL-091426?style=flat-square&logo=postgresql&logoColor=06B6D4)
+![NASM](https://img.shields.io/badge/x86%2FNASM%20Assembly-091426?style=flat-square&logo=assemblyscript&logoColor=7DD3FC)
 
-  <br/><br/>
+#### ⚛️ Frameworks & Libraries
+![ReactJS](https://img.shields.io/badge/ReactJS-031c33?style=flat-square&logo=react&logoColor=38BDF8)
+![React Native](https://img.shields.io/badge/React%20Native-031c33?style=flat-square&logo=react&logoColor=22D3EE)
+![Expo](https://img.shields.io/badge/Expo-031c33?style=flat-square&logo=expo&logoColor=E0F2FE)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-031c33?style=flat-square&logo=springboot&logoColor=34D399)
+<a href="https://libgdx.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/libgdx/libgdx/master/libgdx_logo_dark.svg" alt="libGDX" height="20" /></a>
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-031c33?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
 
-  <!-- Top Languages / Tech Stack Badges -->
-  <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React_Native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-%2338BDF8.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox Studio" />
+#### 🛸 Developer Tools & Platforms
+![Canva](https://img.shields.io/badge/Canva-091426?style=flat-square&logo=canva&logoColor=22D3EE)
+![Figma](https://img.shields.io/badge/Figma-091426?style=flat-square&logo=figma&logoColor=38BDF8)
+![GitHub](https://img.shields.io/badge/GitHub-091426?style=flat-square&logo=github&logoColor=E0F2FE)
+![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-091426?style=flat-square&logo=visualstudiocode&logoColor=0284C7)
+![Supabase](https://img.shields.io/badge/Supabase-091426?style=flat-square&logo=supabase&logoColor=2DD4BF)
+![Lucidchart](https://img.shields.io/badge/Lucidchart-091426?style=flat-square&logo=diagramsdotnet&logoColor=38BDF8)
+![Roblox Studio](https://img.shields.io/badge/Roblox%20Studio-091426?style=flat-square&logo=robloxstudio&logoColor=38BDF8)
+![Unity](https://img.shields.io/badge/Unity-091426?style=flat-square&logo=unity&logoColor=CBD5E1)
+![Gradle](https://img.shields.io/badge/Gradle-091426?style=flat-square&logo=gradle&logoColor=06B6D4)
 
 </div>
+
+> 🐚 **Core Skills:** UI/UX Design • Full-Stack Web & Mobile Development • Wireframing & Prototyping • Game Architecture • Game Development • Glassmorphism
 
 ---
 
