@@ -103,7 +103,7 @@
 
 ## 🧰 Technical Proficiency & Skills
 
-<div align="center">
+<div align="left">
 
 #### 💻 Programming Languages
 ![HTML5](https://img.shields.io/badge/HTML5-031c33?style=flat-square&logo=html5&logoColor=38BDF8)
@@ -143,17 +143,37 @@
 > 🐚 **Core Skills:** UI/UX Design • Full-Stack Web & Mobile Development • Wireframing & Prototyping • Game Architecture • Game Development • Glassmorphism
 
 ---
+---
 
-## 📬 Connect With Me
-
-* 📧 **Email:** `denisebiospherequest@gmail.com`
-* 💬 **Discord:** `bloxycroissant`
-* 🫰 **Facebook:** `Christianne Denise Sabando` 
-* 🩵 **Github:** `bloxycroissant`
+## 📊 GitHub Activity & 2027 Mission
 
 <div align="center">
 
-![Cosmic Ocean Footer](https://capsule-render.vercel.app/api?type=wave&color=0:22d3ee,50:0284c7,100:091426&height=80&section=footer)
+![Repositories](https://img.shields.io/badge/🚀_Repositories-5%2B-031c33?style=for-the-badge&logoColor=38bdf8&labelColor=091426&color=0284c7)
+![Level](https://img.shields.io/badge/🌊_Level-Space_Scholar-031c33?style=for-the-badge&logoColor=86efac&labelColor=091426&color=06b6d4)
+![2027 Goal](https://img.shields.io/badge/🎯_2027_Goal-1%2C000%2B_Contributions-031c33?style=for-the-badge&labelColor=091426&color=22d3ee)
+
+<br/><br/>
+
+![Typing Mission](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=15&duration=4000&pause=1200&color=22D3EE&center=true&vCenter=true&width=580&height=30&lines=Drifting+from+deep+seas+to+distant+galaxies...;Building+stellar+worlds+one+commit+at+a+time+%E2%9C%A8)
+
+</div>
+
+---
+
+## 📬 Connect With Me
+
+<div align="left">
+
+[![Email](https://img.shields.io/badge/Email-denisebiospherequest%40gmail.com-091426?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=031c33)](mailto:denisebiospherequest@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-bloxycroissant-091426?style=for-the-badge&logo=discord&logoColor=22D3EE&labelColor=031c33)](https://discord.com)
+[![GitHub](https://img.shields.io/badge/GitHub-bloxycroissant-091426?style=for-the-badge&logo=github&logoColor=E0F2FE&labelColor=031c33)](https://github.com/bloxycroissant)
+
+*🫰 Facebook: **Christianne Denise Sabando***
+
+<br/>
+
+![Cosmic Ocean Footer](https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,45:0284c7,100:091426&height=120&section=footer&animation=twinkling&text=See%20you%20in%20orbit!%20%F0%9F%9A%80&fontSize=20&fontColor=E0F2FE&fontAlignY=72)
 
 ⭐ *“Building stellar digital worlds, drifting from deep seas to distant galaxies—one line of code at a time.”* 🌊
 
