@@ -1,14 +1,14 @@
 <div align="center">
 
+![Cosmic Ocean Banner](https://capsule-render.vercel.app/api?type=waving&color=0:091426,40:0284c7,75:06b6d4,100:22d3ee&height=180&section=header&text=Bloxy's%20Cosmic%20Ocean&fontSize=42&fontColor=E0F2FE&animation=fadeIn&fontAlignY=38&desc=UI%2FUX%20%E2%80%A2%20Game%20Dev%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20CS%20Student&descAlignY=62&descSize=16)
+
 # 🌌 Welcome to Bloxy's Cosmic Ocean! 🌊
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=26&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=60&lines=UI%2FUX+Designer+%26+Developer;Game+Developer+%26+Full+Stack;Computer+Science+Student+%26+Leader;)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=24&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&height=55&lines=UI%2FUX+Designer+%26+Developer;Game+Developer+%26+Full+Stack;16%2B+Years+of+Art+%26+Clean+Code;2027+Goal%3A+1%2C000%2B+Contributions+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-### 🪐 *UI/UX Designer • UI/UX Developer • Game Developer • Full Stack Developer • CS Student* 🫧
-
-![Cosmic Ocean Divider](https://capsule-render.vercel.app/api?type=wave&color=0:091426,50:0284c7,100:22d3ee&height=95&section=header)
-
----
+<p>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:091426,50:38BDF8,100:091426&height=3" width="85%" />
+</p>
 
 ### 🛸 *“Bridging creative visual arts with clean, scalable code architecture—from deep sea to deep space.”* 🌊
 
