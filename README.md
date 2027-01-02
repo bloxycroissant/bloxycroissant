@@ -145,13 +145,12 @@
 ---
 ---
 
-## 📊 GitHub Activity & 2027 Mission
+## 📊 GitHub Activity
 
 <div align="center">
 
 ![Repositories](https://img.shields.io/badge/🚀_Repositories-5%2B-031c33?style=for-the-badge&logoColor=38bdf8&labelColor=091426&color=0284c7)
 ![Level](https://img.shields.io/badge/🌊_Level-Space_Scholar-031c33?style=for-the-badge&logoColor=86efac&labelColor=091426&color=06b6d4)
-![2027 Goal](https://img.shields.io/badge/🎯_2027_Goal-1%2C000%2B_Contributions-031c33?style=for-the-badge&labelColor=091426&color=22d3ee)
 
 <br/><br/>
 
