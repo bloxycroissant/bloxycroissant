@@ -38,7 +38,7 @@
 
 <br/>
 
-![CROISSANT GAMES](https://img.shields.io/badge/CROISSANT%20GAMES-Personal%20Org%20%282022--Present%29-091426?style=for-the-badge&color=0284c7&labelColor=031c33&logo=rocket&logoColor=38bdf8)
+![CROISSANT GAMES](https://img.shields.io/badge/CROISSANT%20GAMES-Personal%20Org%20%282020--Present%29-091426?style=for-the-badge&color=0284c7&labelColor=031c33&logo=rocket&logoColor=38bdf8)
 ![FANATIC FOUR GAMES](https://img.shields.io/badge/FANATIC%20FOUR%20GAMES-School%20Org%20%282026--2027%29-091426?style=for-the-badge&color=06b6d4&labelColor=031c33&logo=gamepad&logoColor=22d3ee)
 ![404: Brain Not Found](https://img.shields.io/badge/404%3A%20Brain%20Not%20Found-Sub%20School%20Org%20%282026--2027%29-091426?style=for-the-badge&color=0369a1&labelColor=031c33&logo=sparkles&logoColor=7dd3fc)
 
